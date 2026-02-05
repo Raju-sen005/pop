@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Navkar India Plaster Pvt. Ltd.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #004a99;
+            --primary-green: #27ae60;
+            --dark-navy: #2c3e50;
+            --light-bg: #f8f9fa;
+        }
+
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; margin: 0; }
+
+        /* Hero Section */
+        .about-hero { 
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('https://images.unsplash.com/photo-1574123853831-e36551b991c2?auto=format&fit=crop&q=80'); 
+            padding: 120px 0; color: white; text-align: center; background-size: cover; background-position: center; 
+        }
+        .about-hero h1 { font-size: 3.5rem; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 2px; }
+        .about-hero p { font-size: 1.4rem; color: #27ae60; font-weight: 500; }
+
+        /* History Section */
+        .section-padding { padding: 80px 0; }
+        .history-box { display: flex; flex-wrap: wrap; gap: 50px; align-items: flex-start; }
+        .history-text { flex: 1; min-width: 320px; }
+        .history-text h2 { color: var(--dark-navy); font-size: 2.2rem; margin-bottom: 20px; position: relative; }
+        .history-text h2::after { content: ''; display: block; width: 50px; height: 4px; background: var(--primary-green); margin-top: 10px; }
+
+        /* Stats Card Styling */
+        .stats-highlight { flex: 1; background: #ffffff; padding: 40px; border-radius: 20px; box-shadow: 0 15px 50px rgba(0,0,0,0.08); border-top: 6px solid #ffc107; }
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin-top: 25px; }
+        .stat-card { background: var(--light-bg); padding: 20px 10px; border-radius: 12px; text-align: center; transition: 0.3s; }
+        .stat-card:hover { transform: translateY(-5px); background: #fff; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .stat-card h2 { color: var(--primary-blue); font-size: 1.8rem; margin: 0; }
+        .stat-card p { font-size: 0.85rem; color: #666; font-weight: 600; margin-top: 5px; }
+
+        /* Divisions Section */
+        .division-card { 
+            padding: 40px; border-radius: 20px; margin-bottom: 30px; 
+            transition: 0.3s; display: flex; gap: 25px; align-items: center;
+        }
+        .division-card i { font-size: 3rem; }
+        .construction-div { background: #eef5ff; border-left: 8px solid var(--primary-blue); }
+        .agri-div { background: #f2faf5; border-left: 8px solid var(--primary-green); }
+
+        /* Partners / Features Section */
+        .features-section { background: var(--dark-navy); color: white; padding: 80px 20px; border-radius: 30px; margin: 60px 0; }
+        .feature-item { text-align: center; padding: 20px; }
+        .feature-item i { font-size: 2.5rem; color: var(--primary-green); margin-bottom: 15px; }
+
+        /* Vision Box */
+        .vision-box { 
+            background: linear-gradient(135deg, #2c3e50 0%, #000000 100%); 
+            color: white; padding: 60px; border-radius: 25px; text-align: center; margin-top: 80px;
+        }
+        .quote-line { font-size: 1.5rem; font-style: italic; color: #27ae60; margin-top: 20px; display: block; }
+
+        footer { background: #1a1a1a; color: #888; padding: 40px 0; text-align: center; margin-top: 80px; }
+
+        @media (max-width: 768px) {
+            .about-hero h1 { font-size: 2.2rem; }
+            .division-card { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+ <header>
+    <nav class="container">
+        <div class="logo">
+            <img src="img/logo-img-1.jpeg" alt="Navkar Logo">
+        </div>
+        <div class="menu-icon" id="menuBtn">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.htm">Our Brands</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="dealer-enquiry.html">Dealer Enquiry</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li class="lang-switch"><b>EN | हिंदी</b></li>
+        </ul>
+    </nav>
+</header>
+
+    <section class="about-hero">
+        <div class="container">
+            <h1>Our Legacy of Excellence</h1>
+            <p>Mining & Manufacturing Quality Since 1998</p>
+        </div>
+    </section>
+
+    <section class="container section-padding">
+        <div class="history-box">
+            <div class="history-text">
+                <h2>Who We Are</h2>
+                <p>Navkar India Plaster Private Limited is a professionally managed organization headquartered at <strong>Bikaner, Rajasthan</strong>. Operating at the heart of India’s mineral-rich belt, we have full control over raw materials, ensuring unmatched reliability.</p>
+                <p>Our journey began in <strong>1998</strong> with gypsum mining, and by <strong>2007</strong>, we established our first high-tech POP manufacturing plant at Khara, Bikaner.</p>
+            </div>
+            
+            <div class="stats-highlight">
+                <h4 style="margin-top: 0; color: #555; text-transform: uppercase; font-size: 0.9rem;">Performance Metrics</h4>
+                <div class="stats-grid">
+                    <div class="stat-card"><h2>42K</h2><p>Annual Job-Work (MT)</p></div>
+                    <div class="stat-card"><h2>18K</h2><p>In-house Brand (MT)</p></div>
+                    <div class="stat-card"><h2>61+</h2><p>Fertiliser Partners</p></div>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 80px;">
+            <div class="division-card construction-div">
+                <i class="fas fa-city" style="color: var(--primary-blue);"></i>
+                <div>
+                    <h2 style="margin: 0; color: var(--primary-blue);">Construction & Industrial Solutions</h2>
+                    <p>We are a preferred job-work partner for national leaders like the <strong>JK Group</strong> and <strong>Birla Group</strong>. Our POP is renowned for its consistent fineness and reliable setting characteristics, backed by our own captive mines.</p>
+                </div>
+            </div>
+
+            <div class="division-card agri-div">
+                <i class="fas fa-seedling" style="color: var(--primary-green);"></i>
+                <div>
+                    <h2 style="margin: 0; color: var(--primary-green);">Mrida Shakti – Pioneering Soil Health</h2>
+                    <p>Launched for the retail farming community in 2025, Mrida Shakti brings mineral expertise directly to farmers. Expanding rapidly from Gujarat to Maharashtra with <strong>ISI-compliant</strong> standards.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="features-section">
+            <h3 style="text-align: center; font-size: 2rem; margin-bottom: 40px;">What Truly Sets Us Apart</h3>
+            <div class="stats-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                <div class="feature-item">
+                    <i class="fas fa-microscope"></i>
+                    <h4>Quality Control</h4>
+                    <p>Batch-wise testing in our in-house ISI laboratory.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-handshake"></i>
+                    <h4>Ethical Practices</h4>
+                    <p>Transparency and integrity in every business deal.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-truck-moving"></i>
+                    <h4>Mine-to-Market</h4>
+                    <p>Complete control over the supply chain for reliability.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="vision-box">
+            <h3>Looking Ahead</h3>
+            <p>Our vision is clear: To strengthen leadership in construction materials while making <strong>Mrida Shakti</strong> a trusted name for sustainable farming across India.</p>
+            <span class="quote-line">"Driven by experience. Powered by quality. Focused on the future."</span>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Navkar India Plaster Pvt. Ltd. | Mining excellence since 1998.</p>
+        </div>
+    </footer>
+<script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    menuBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        // Icon change karne ke liye (Optional)
+        const icon = menuBtn.querySelector('i');
+        icon.classList.toggle('fa-bars');
+        icon.classList.toggle('fa-times');
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources & Downloads | Navkar India Plaster</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Global Styles with Segoe UI */
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.6; 
+            color: #333; 
+            margin: 0; 
+            background-color: #fcfcfc;
+        }
+
+        .container { max-width: 1140px; margin: auto; padding: 0 20px; }
+
+        /* Hero Section */
+        .res-hero { 
+            background: linear-gradient(135deg, #2c3e50 0%, #1a252f 100%); 
+            color: white; 
+            padding: 90px 0; 
+            text-align: center; 
+            border-bottom: 6px solid #27ae60;
+        }
+        .res-hero h1 { font-size: 3rem; margin-bottom: 10px; font-weight: 700; }
+        .res-hero p { font-size: 1.25rem; color: #27ae60; opacity: 0.9; }
+
+        /* Resource Cards Grid */
+        .res-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+            gap: 30px; 
+            margin-top: -50px; /* Overlap effect */
+            position: relative;
+            z-index: 5;
+        }
+        
+        .res-card { 
+            background: white; 
+            padding: 40px 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+            border-top: 5px solid #004a99; 
+            transition: all 0.3s ease;
+        }
+        .res-card:hover { transform: translateY(-10px); box-shadow: 0 15px 40px rgba(0,0,0,0.15); }
+        .res-card i { font-size: 40px; color: #004a99; margin-bottom: 25px; display: block; }
+        .res-card h3 { font-size: 1.5rem; margin-bottom: 20px; color: #2c3e50; }
+        
+        /* Document List Styling */
+        .doc-list { list-style: none; padding: 0; margin: 20px 0; }
+        .doc-list li { 
+            padding: 12px 0; 
+            border-bottom: 1px solid #f0f0f0; 
+            display: flex; 
+            align-items: center; 
+            justify-content: space-between; 
+            transition: 0.2s;
+        }
+        .doc-list li:last-child { border-bottom: none; }
+        .doc-list li a { color: #444; text-decoration: none; font-weight: 500; font-size: 1rem; flex: 1; }
+        .doc-list li a:hover { color: #c0392b; }
+        
+        .download-icon { 
+            color: #c0392b; 
+            font-size: 20px; 
+            padding: 8px; 
+            background: #fff5f5; 
+            border-radius: 8px; 
+            transition: 0.3s;
+        }
+        .doc-list li:hover .download-icon { background: #c0392b; color: white; }
+        
+        /* FAQ & Blogs */
+        .section-title-alt { text-align: center; font-size: 2.2rem; margin: 60px 0 40px; color: #2c3e50; }
+        
+        .faq-section { background: #f4f7f6; padding: 80px 0; border-radius: 40px 40px 0 0; }
+        .faq-box { 
+            background: white; 
+            padding: 25px; 
+            border-radius: 12px; 
+            margin-bottom: 20px; 
+            border-left: 5px solid #27ae60; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+        }
+        .faq-box strong { font-size: 1.1rem; color: #1b5e20; display: block; margin-bottom: 8px; }
+
+        .blog-card { 
+            background: #fff; 
+            padding: 25px; 
+            border-radius: 12px; 
+            border: 1px solid #eee; 
+            transition: 0.3s; 
+        }
+        .blog-card:hover { border-color: #27ae60; background: #f9fffb; }
+        .blog-card h4 { color: #004a99; margin-bottom: 10px; font-size: 1.2rem; }
+
+        /* Bottom Support Box */
+        .support-cta { 
+            background: #ffffff; 
+            margin: 80px auto; 
+            padding: 50px; 
+            border: 2px dashed #004a99; 
+            border-radius: 25px; 
+            text-align: center; 
+        }
+        .btn { 
+            display: inline-block; 
+            padding: 12px 30px; 
+            margin: 10px; 
+            border-radius: 50px; 
+            text-decoration: none; 
+            font-weight: 600; 
+            transition: 0.3s; 
+        }
+        .btn-primary { background: #004a99; color: white; }
+        .btn-secondary { background: #25d366; color: white; }
+        .btn:hover { transform: scale(1.05); filter: brightness(1.1); }
+
+        footer { background: #1a1a1a; color: #888; padding: 40px 0; text-align: center; }
+
+        @media (max-width: 768px) {
+            .res-hero h1 { font-size: 2.2rem; }
+            .res-grid { margin-top: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+  <header>
+    <nav class="container">
+        <div class="logo">
+            <img src="img/logo-img-1.jpeg" alt="Navkar Logo">
+        </div>
+        <div class="menu-icon" id="menuBtn">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.htm">Our Brands</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="dealer-enquiry.html">Dealer Enquiry</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li class="lang-switch"><b>EN | हिंदी</b></li>
+        </ul>
+    </nav>
+</header>
+
+    <section class="res-hero">
+        <div class="container">
+            <h1>Resources & Knowledge Hub</h1>
+            <p>Empowering you with technical expertise and documentation.</p>
+        </div>
+    </section>
+
+    <section class="container" style="padding: 80px 0 40px;">
+        <div class="res-grid">
+            <div class="res-card">
+                <i class="fas fa-book-open"></i>
+                <h3>Product Brochures</h3>
+                <ul class="doc-list">
+                    <li><a href="#">Navkar India Plaster® (POP)</a> <i class="fas fa-file-pdf download-icon"></i></li>
+                    <li><a href="#">Mrida Shakti® (Agri Gypsum)</a> <i class="fas fa-file-pdf download-icon"></i></li>
+                </ul>
+            </div>
+
+            <div class="res-card" style="border-top-color: #27ae60;">
+                <i class="fas fa-seedling" style="color: #27ae60;"></i>
+                <h3>Agriculture Guides</h3>
+                <ul class="doc-list">
+                    <li><a href="#">Soil Application Guidelines</a> <i class="fas fa-file-alt download-icon"></i></li>
+                    <li><a href="#">Crop-wise Usage Chart</a> <i class="fas fa-file-alt download-icon"></i></li>
+                    <li><a href="#">Saline Soil Management</a> <i class="fas fa-file-alt download-icon"></i></li>
+                </ul>
+                <span class="badge-green">Standard Dosage: 200–500 kg/acre</span>
+            </div>
+
+            <div class="res-card">
+                <i class="fas fa-flask"></i>
+                <h3>Quality Certificates</h3>
+                <ul class="doc-list">
+                    <li><a href="#">In-house ISI Lab Reports</a> <i class="fas fa-award download-icon"></i></li>
+                    <li><a href="#">Batch-wise Quality Check</a> <i class="fas fa-award download-icon"></i></li>
+                    <li><a href="#">ISO 9001:2015 Certs</a> <i class="fas fa-award download-icon"></i></li>
+                </ul>
+            </div>
+        </div>
+
+        <h2 class="section-title-alt">Blog & Industry Insights</h2>
+        <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px;">
+            <div class="blog-card">
+                <h4>Construction Tips</h4>
+                <p style="font-size: 0.95rem; color: #666;">Modern POP application techniques for zero-crack surfaces and premium whitening.</p>
+            </div>
+            <div class="blog-card">
+                <h4>Agri Science</h4>
+                <p style="font-size: 0.95rem; color: #666;">How Calcium Sulfate (Gypsum) helps in neutralizing alkaline soil for better crop yield.</p>
+            </div>
+            <div class="blog-card">
+                <h4>Best Practices</h4>
+                <p style="font-size: 0.95rem; color: #666;">Understanding the "Mine-to-Market" advantage and why batch testing matters.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title-alt" style="margin-top: 0;">Frequently Asked Questions</h2>
+            <div style="max-width: 850px; margin: auto;">
+                <div class="faq-box">
+                    <strong>Q: Navkar POP ka ideal setting time kya hota hai?</strong>
+                    <p>Hamari POP 15-20 minutes ka optimal setting time provide karti hai, jo mistry aur contractors ke liye perfectly manageable hota hai.</p>
+                </div>
+                <div class="faq-box" style="border-left-color: #004a99;">
+                    <strong>Q: Kya hum Mrida Shakti ko organic farming mein use kar sakte hain?</strong>
+                    <p>Ji haan, Gypsum ek natural mineral hai jo soil structure ko sudharne mein madad karta hai bina kisi harmful chemical impact ke.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="support-cta">
+            <h3 style="font-size: 1.8rem; color: #2c3e50;">Need a Specific Document?</h3>
+            <p style="color: #666; margin-bottom: 25px;">Agar aapko koi specific lab report ya technical datasheet chahiye, toh hamari team se sampark karein.</p>
+            <a href="tel:+91XXXXXXXXXX" class="btn btn-primary"><i class="fas fa-phone-alt"></i> Call Support</a>
+            <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-secondary"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Navkar India Plaster Pvt. Ltd. | Mining Excellence since 1998.</p>
+        </div>
+    </footer>
+<script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    menuBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        // Icon change karne ke liye (Optional)
+        const icon = menuBtn.querySelector('i');
+        icon.classList.toggle('fa-bars');
+        icon.classList.toggle('fa-times');
+    });
+</script>
+</body>
+</html>

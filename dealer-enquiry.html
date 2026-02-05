@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dealer & Distributor Enquiry | Navkar India Plaster</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #004a99;
+            --primary-green: #27ae60;
+            --dark-navy: #1a252f;
+            --input-bg: #fdfdfd;
+        }
+
+       body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; margin: 0; }
+
+        /* Hero Section */
+        .dealer-hero { 
+            background: linear-gradient(135deg, var(--dark-navy) 0%, #2c3e50 100%); 
+            color: white; padding: 100px 0 140px; text-align: center; 
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+        .dealer-hero h1 { font-size: 3rem; margin-bottom: 10px; font-weight: 700; }
+        .dealer-hero p { font-size: 1.2rem; color: #27ae60; opacity: 0.9; }
+
+        /* Form Container - SUPER STYLISH */
+        .enquiry-form-container { 
+            background: #ffffff; 
+            padding: 50px; 
+            border-radius: 24px; 
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1); 
+            margin: -80px auto 60px; 
+            max-width: 900px;
+            position: relative; 
+            z-index: 10; 
+            border: 1px solid rgba(0, 74, 153, 0.1);
+        }
+
+        .form-section-title { 
+            font-size: 1.1rem;
+            color: var(--primary-blue);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 30px 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+        }
+        .form-section-title::after {
+            content: ''; flex: 1; height: 1px; background: #eee;
+        }
+
+        /* Input Styling */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid #eef0f2;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: var(--input-bg);
+            box-sizing: border-box;
+        }
+
+        input:focus, select:focus {
+            border-color: var(--primary-blue);
+            outline: none;
+            background: #fff;
+            box-shadow: 0 5px 15px rgba(0, 74, 153, 0.05);
+        }
+
+        /* Checkbox Styling */
+        .checkbox-group { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+            gap: 15px; padding: 15px; background: #f9f9f9; border-radius: 12px;
+        }
+        .checkbox-item { 
+            display: flex; align-items: center; gap: 12px; cursor: pointer; font-weight: 500;
+        }
+        .checkbox-item input { width: 20px; height: 20px; accent-color: var(--primary-green); }
+
+        /* Submit Button */
+        .submit-btn {
+            background: linear-gradient(to right, var(--primary-blue), #0062cc);
+            color: white;
+            padding: 18px 60px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0, 74, 153, 0.2);
+            margin-top: 40px;
+        }
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(0, 74, 153, 0.3);
+            filter: brightness(1.1);
+        }
+
+        /* Feature Cards */
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin: 60px 0; }
+        .feature-card { 
+            background: white; padding: 40px 30px; border-radius: 20px; text-align: center;
+            transition: 0.4s; border-bottom: 4px solid #eee;
+        }
+        .feature-card:hover { transform: translateY(-10px); border-bottom-color: var(--primary-green); box-shadow: 0 20px 40px rgba(0,0,0,0.05); }
+        .feature-card i { font-size: 45px; color: var(--primary-green); margin-bottom: 20px; }
+        .feature-card h4 { font-size: 1.4rem; margin-bottom: 10px; color: var(--dark-navy); }
+
+        /* Steps Section */
+        .steps-container { background: #fff; padding: 60px 40px; border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.03); }
+        .step-box { padding: 25px; transition: 0.3s; }
+        .step-number { 
+            background: var(--primary-green); color: white; width: 45px; height: 45px; 
+            display: flex; align-items: center; justify-content: center; border-radius: 50%; 
+            margin: 0 auto 15px; font-weight: 700; font-size: 1.2rem;
+            box-shadow: 0 5px 15px rgba(39, 174, 96, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .enquiry-form-container { padding: 30px 20px; margin-top: -40px; }
+            .dealer-hero h1 { font-size: 2rem; }
+            .submit-btn { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <nav class="container">
+        <div class="logo">
+            <img src="img/logo-img-1.jpeg" alt="Navkar Logo">
+        </div>
+        <div class="menu-icon" id="menuBtn">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.htm">Our Brands</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="dealer-enquiry.html">Dealer Enquiry</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li class="lang-switch"><b>EN | हिंदी</b></li>
+        </ul>
+    </nav>
+</header>
+
+    <section class="dealer-hero">
+        <div class="container">
+            <h1>Partner With a Industry Leader</h1>
+            <p>Expand your horizons with Navkar India Plaster® & Mrida Shakti®</p>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="enquiry-form-container">
+            <h2 style="text-align: center; color: var(--dark-navy); margin-top: 0;">Partnership Enquiry Form</h2>
+            <p style="text-align: center; color: #777; margin-bottom: 40px;">Fill in the details below and our team will get back to you within 24-48 hours.</p>
+            
+            <form action="#">
+                <div class="form-section-title"><i class="fas fa-user-circle"></i> Basic Details</div>
+                <div class="grid">
+                    <input type="text" placeholder="Firm / Company Name" required>
+                    <input type="text" placeholder="Contact Person Name" required>
+                    <input type="tel" placeholder="Mobile Number" required>
+                    <input type="email" placeholder="Email ID">
+                    <input type="text" placeholder="City / District / State" required>
+                </div>
+
+                <div class="form-section-title"><i class="fas fa-briefcase"></i> Business Information</div>
+                <div class="grid">
+                    <select required>
+                        <option value="">Nature of Business</option>
+                        <option>Dealer</option>
+                        <option>Distributor</option>
+                        <option>Wholesaler</option>
+                        <option>Retailer</option>
+                    </select>
+                    <input type="number" placeholder="Years in Business">
+                    <input type="text" placeholder="Area of Operation">
+                    <input type="text" placeholder="Current Products Handled">
+                </div>
+
+                <div class="form-section-title"><i class="fas fa-tags"></i> Brand Interest</div>
+                <div class="checkbox-group">
+                    <label class="checkbox-item"><input type="checkbox"> Navkar India Plaster (POP)</label>
+                    <label class="checkbox-item"><input type="checkbox"> Mrida Shakti (Agri Gypsum)</label>
+                </div>
+
+                <div class="form-section-title"><i class="fas fa-warehouse"></i> Infrastructure & Volume</div>
+                <div class="grid">
+                    <select>
+                        <option value="">Godown / Storage Facility?</option>
+                        <option>Available</option>
+                        <option>Not Available</option>
+                    </select>
+                    <select>
+                        <option value="">Transport Facility?</option>
+                        <option>Available</option>
+                        <option>Not Available</option>
+                    </select>
+                    <input type="text" placeholder="Expected Monthly Volume (MT)">
+                </div>
+
+                <div style="text-align: center;">
+                    <button type="submit" class="submit-btn">Send Partnership Request</button>
+                </div>
+            </form>
+        </div>
+
+        <div style="margin-top: 100px;">
+            <h2 class="section-title" style="text-align:center; font-size: 2.5rem;">The Navkar Advantage</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <i class="fas fa-gem"></i>
+                    <h4>Premium Purity</h4>
+                    <p>Own gypsum mines and in-house ISI lab ensuring 100% batch-wise consistency.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h4>High Profitability</h4>
+                    <p>Get direct-from-factory pricing with healthy margins for your business growth.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-ad"></i>
+                    <h4>Marketing Muscle</h4>
+                    <p>Full support with brochures, technical guides, and lead generation in your area.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="steps-container" style="margin-bottom: 80px;">
+            <h3 style="text-align: center; font-size: 2rem; margin-bottom: 40px; color: var(--dark-navy);">Simplified Onboarding</h3>
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));">
+                <div class="step-box"><div class="step-number">1</div><p style="text-align:center; font-weight:600;">Form Review</p></div>
+                <div class="step-box"><div class="step-number">2</div><p style="text-align:center; font-weight:600;">Consultation</p></div>
+                <div class="step-box"><div class="step-number">3</div><p style="text-align:center; font-weight:600;">Quality Check</p></div>
+                <div class="step-box"><div class="step-number">4</div><p style="text-align:center; font-weight:600;">Start Trading</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container" style="text-align: center; padding: 40px 0; color: #888;">
+            <p><strong>Navkar India Plaster Pvt. Ltd.</strong><br>Building India's Future Together.</p>
+            <p>&copy; 2026 All Rights Reserved.</p>
+        </div>
+    </footer>
+<script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    menuBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        // Icon change karne ke liye (Optional)
+        const icon = menuBtn.querySelector('i');
+        icon.classList.toggle('fa-bars');
+        icon.classList.toggle('fa-times');
+    });
+</script>
+</body>
+</html>
